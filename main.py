@@ -725,9 +725,9 @@ if __name__ == "__main__":
                 timeout=180,
                 allowed_tries=2,
             ),
-            "summarizer": "openrouter/google/gemma-4-31b-it:free",
+            "summarizer": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
             "researcher": GeneralLlm(
-                model="openrouter/google/gemma-4-31b-it:free",
+                model="openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
                 temperature=0.3,
                 timeout=180,
                 allowed_tries=2,
